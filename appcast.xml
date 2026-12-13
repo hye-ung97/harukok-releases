@@ -1,6 +1,15 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <title>하루콕</title>
+    <item>
+      <title>하루콕 0.2.0</title>
+      <pubDate>Sun, 13 Dec 2026 14:25:00 +0000</pubDate>
+      <sparkle:version>202612131356</sparkle:version>
+      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;정식 서명 · 공증을 받아 이제 '그래도 열기' 없이 바로 열려요&lt;/li&gt;&lt;li&gt;새 오리지널 캐릭터 18종이 생겼어요&lt;/li&gt;&lt;li&gt;업무 · 일상 공간을 나눠 쓸 수 있어요 (설정 › 공간)&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/hye-ung97/harukok-releases/releases/download/v0.2.0/Harukok-0.2.0.zip" type="application/octet-stream" length="40140337" sparkle:edSignature="pUmvHyUk4HVavnvlARoRCQtUbLkYhO+F2kd1z65tTOXvS5Qx/w9x7Wy7kWgmb5u1R6de0oSxzC15ZLbGBafsCQ==" />
+    </item>
   </channel>
 </rss>
