@@ -3,6 +3,15 @@
   <channel>
     <title>하루콕</title>
     <item>
+      <title>하루콕 0.2.1</title>
+      <pubDate>Mon, 14 Dec 2026 01:29:04 +0000</pubDate>
+      <sparkle:version>202612140126</sparkle:version>
+      <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;새 앱 아이콘으로 바뀌었어요&lt;/li&gt;&lt;li&gt;캐릭터 그림 가장자리가 잘려 보이던 걸 고쳤어요&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/hye-ung97/harukok-releases/releases/download/v0.2.1/Harukok-0.2.1.zip" type="application/octet-stream" length="38010580" sparkle:edSignature="/3P4DOrIPNpfuN+iLXWAdOrSN6v0kjfagTmmzVCkPuFa8NpHhHcgJeORoGK0fX2/9bOcq8xWaiOb8Dd27h1dBA==" />
+    </item>
+    <item>
       <title>하루콕 0.2.0</title>
       <pubDate>Sun, 13 Dec 2026 14:25:00 +0000</pubDate>
       <sparkle:version>202612131356</sparkle:version>
