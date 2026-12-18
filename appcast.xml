@@ -3,6 +3,15 @@
   <channel>
     <title>하루콕</title>
     <item>
+      <title>하루콕 0.2.3</title>
+      <pubDate>Fri, 18 Dec 2026 11:36:06 +0000</pubDate>
+      <sparkle:version>202612181132</sparkle:version>
+      <sparkle:shortVersionString>0.2.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;Jira 위젯 아래 '↻ 동기화'를 누르면 바로 새로 가져와요&lt;/li&gt;&lt;li&gt;동기화가 안 되면 '동기화 못 했어요'로 알려 줘요&lt;/li&gt;&lt;li&gt;Jira 로그인이 자주 풀리지 않게 손봤어요&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/hye-ung97/harukok-releases/releases/download/v0.2.3/Harukok-0.2.3.zip" type="application/octet-stream" length="38103103" sparkle:edSignature="z866JfMPm+zYAoyJFa44D2GdSt/3elyc+a5w9tfj9K4rp32EVoakMFbEpFo/EM3+mZ4DllvaLi2hoDTKqo5TBQ==" />
+    </item>
+    <item>
       <title>하루콕 0.2.2</title>
       <pubDate>Tue, 15 Dec 2026 16:10:53 +0900</pubDate>
       <sparkle:version>202612151607</sparkle:version>
